@@ -1,0 +1,5 @@
+name: "github_workflow"
+title: "GitHub Workflow"
+description: "Work with the user's GitHub repositories, issues, pull requests and code, and verify every result before reporting it."
+category: "Work and knowledge"
+include_in_prompt: true
